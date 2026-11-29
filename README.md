@@ -1,15 +1,18 @@
 # Project Title: Voice Expense Tracker
 
-Live Demo: https://voice-expense-tracker-efjeqy7kjlpzxawubbpswd.streamlit.app/
+A voice-enabled expense-tracking prototype that converts spoken expenses into editable structured records and spending summaries.
 
-Short Description: An application that transcribes user voice recordings of expenses using the local Whisper model and uses the DeepSeek LLM for structured data extraction and categorization.
+**Pipeline:** audio input → Whisper transcription → DeepSeek extraction and categorization → editable review → history and visualization
 
----
+- [Project Demo](videos/Project_Demo_372.mp4)
+- [Technical Walkthrough](videos/Technical_Walkthrough_372.mp4)
+- [Live Demo](https://voice-expense-tracker-efjeqy7kjlpzxawubbpswd.streamlit.app/)
 
-## What it Does
+## System Overview
 
-The Voice Expense Tracker is an AI application designed to streamline personal finance management through natural language processing. Instead of manual data entry, the system allows users to simply speak their expenses (e.g., "I spent 25 dollars on lunch and 50 on groceries"), automatically converting raw audio into structured financial data. The application operates on a two-stage pipeline:
-First,  the system utilizes OpenAI's Whisper model to transcribe user audio. Second, the transcribed text is processed by the DeepSeek V3 Large Language Model. Unlike simple keyword matching, the LLM employs advanced reasoning to precisely extract entities and monetary amounts while intelligently mapping items to predefined categories. Beyond basic extraction, the model actively performs logic correction to resolve speech errors and enforces safety guardrails to filter out toxic or irrelevant content. Once processed, the data is presented in an editable review table for user to edit. Then the confirmed expenses are stored in a persistent session history and visualized through dynamic charts to provide immediate insights into spending habits.
+The application uses Whisper to transcribe recorded expenses and DeepSeek V3 to extract items, amounts, and categories. Users can review and edit the proposed records before saving them. Confirmed expenses are stored in session history and summarized through spending visualizations.
+
+The editable review step addresses two observed limitations: speech-recognition errors in noisy or accented audio and ambiguity in personal expense categories.
 
 ---
 
