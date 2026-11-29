@@ -21,7 +21,7 @@ Ensure the following are installed on your system:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone [https://github.com/Yue-ctrl793/voice-expense-tracker.git](https://github.com/Yue-ctrl793/voice-expense-tracker.git)
+git clone https://github.com/Yue-ctrl793/voice-expense-tracker.git
 cd voice-expense-tracker
 ```
 
