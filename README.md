@@ -26,7 +26,7 @@ Note on Resource Limits: The live demo is hosted on the Streamlit Community Clou
 
 To run locally:
 
-1.  **Clone the Install:**
+1.  **Clone the Repository:**
     ```bash
     git clone https://github.com/Yue-ctrl793/voice-expense-tracker.git
     cd voice-expense-tracker
