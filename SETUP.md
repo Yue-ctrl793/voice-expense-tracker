@@ -57,7 +57,7 @@ Create a secrets file in the .streamlit directory:
 Open .streamlit/secrets.toml and add your API Key:
 ```bash
 # .streamlit/secrets.toml
-DEEPSEEK_API_KEY = "sk-72dffba7962240dab3ef69f92229d83e"
+DEEPSEEK_API_KEY = "your_api_key_here"
 ```
 
 Note: This project points to https://api.deepseek.com. A standard OpenAI key will NOT work. 
