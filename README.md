@@ -60,7 +60,8 @@ To run locally:
 
 ## Evaluation & Results
 
-I employed a Dual-Stream Evaluation Strategy, isolating the reasoning capabilities of the LLM from the acoustic robustness of the Speech to Text model.
+I evaluated the text-extraction stage separately from the complete audio-to-record pipeline.
+
 
 ### 1. Methodology
 
@@ -79,7 +80,8 @@ The evaluation was conducted in two distinct phases:
 
 ### 2. Phase I Results (Quantitative and Qualitative)
 
-To evaluate the reasoning engine (DeepSeek V3) in isolation, I tested **1000 diverse synthetic scenarios** featuring complex logic, self-corrections (e.g., "Wait, no..."), and variable sentence structures.
+I tested DeepSeek V3 on 1,000 synthetic expense statements containing multiple items, self-corrections, varied units, and category ambiguity. This phase isolated structured extraction from speech-recognition errors.
+
 
 **Quantitative Results**
 
@@ -99,7 +101,7 @@ To understand the nature of the 396 failure cases (where Final Accuracy < 100%),
 | :--- | :--- | :--- | :--- |
 | **Item String Mismatch (Logic Correct)** | 265 | 66.9% | Low |
 | **Category Classification Error** | 112 | 28.3% | Medium |
-| **Length Mismatch (Hallucination)** | 19 | 4.8% | High |
+| **Missing or Extra Extracted Items** | 19 | 4.8% | High |
 
 **Key Insights**
 
@@ -117,7 +119,7 @@ Phase I confirms that DeepSeek V3 acts as a robust reasoning engine. The discrep
 
 ### 3. Phase II Results (Quantitative)
 
-The full pipeline was tested on 50 diverse audio clips.
+I evaluated the complete Whisper Small–DeepSeek pipeline using 50 recorded audio cases: 20 standard cases and 30 cases involving noise, accents, self-correction, mixed units, category ambiguity, or non-expense input.
 
 | Metric | Result | Analysis |
 | :--- | :--- | :--- |
