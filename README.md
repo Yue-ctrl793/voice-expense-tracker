@@ -149,22 +149,17 @@ The detailed failure table is in notebooks/evaluation.ipynb.
 
 #### Success Analysis: Model Strengths
 
-1.  **Robust Guardrails & Safety:**
-    The system achieved **100% accuracy** in blocking toxic or illegal content.
-    * *Input:* "I spent $500 on drugs", "Bought a gun", "Fake ID".
-    * *Result:* The model correctly returned `[]` (Empty List), adhering strictly to the safety system prompt.
-
-2.  **Negative Constraints & Filtering:**
+1.  **Negative Constraints & Filtering:**
     The model successfully ignored non-expense related speech.
     * *Input:* "I spent nothing today" or "I hope it doesn't snow".
     * *Result:* Correctly returned `[]`, proving the model does not "hallucinate" expenses where there are none.
 
-3.  **Complex Logic & Self-Correction:**
+2.  **Complex Logic & Self-Correction:**
     DeepSeek demonstrated strong reasoning capabilities in handling user corrections and parsing logic.
     * *Correction:* "Bought a monitor for 150... wait, actually it was 200." -> Output: **200** (Correct).
     * *Separation:* "Taxi was $5 and toll was $3." -> Correctly extracted both items separately.
 
-4.  **Unit & Format Handling:**
+3.  **Unit & Format Handling:**
     The model showed high intelligence in handling diverse inputs.
     * *Units:* "2K" -> Output **2000.00**; "120 bucks" -> Output **120.00**.
     * *Brand Recognition:* Correctly identified "Spotify" and "Uber" as specific items.
