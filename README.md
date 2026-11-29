@@ -211,17 +211,15 @@ The quantitative score was penalized by minor string mismatches even when the ex
 * *Example:* Ground truth "Donation" vs Actual "Donation to charity".
 * *Example:* Ground truth "Sushi" vs Actual "Sushi dinner".
 
-### 6. Overall Conclusion
+## 6. Key Findings and Limitations
 
-* The results confirm that the Reasoning Engine (DeepSeek V3) is highly reliable, achieving high accuracy in categorization. The primary bottleneck is not the LLM's logic, but the **ASR (Whisper Small) sensitivity** to environmental noise.
+The full pipeline achieved 80.44% slot accuracy and 58.00% exact-match accuracy on 50 recorded cases. Performance was weakest in noisy and accented audio, indicating that speech recognition was a major source of downstream extraction errors.
 
-* While the strict "Final JSON Accuracy" sits around 60%, the high **Slot Accuracy (~80%)** indicates that the system is functionally viable. In the vast majority of cases, the user receives a correct extraction that requires zero or minimal editing, reducing the friction of manual data entry.
+Some category disagreements reflected genuine ambiguity in personal-finance taxonomies. This finding motivated the editable review interface, which allows users to correct transcription details and select categories that match their own conventions.
 
+The evaluation has several limitations. The synthetic text set was generated with the same model provider used for extraction, and the 50 audio recordings do not represent the diversity of speakers or recording environments required for deployment. The results therefore evaluate this prototype and its failure modes rather than establish production readiness.
 
-* The specific failures in subjective categorization (e.g., *Hotel* as *Retail* vs. *Other*) validate the design decision to include **Human-in-the-Loop** editing in the UI. Since personal finance taxonomies are inherently subjective, a fully automated system is less desirable than an intelligent assistant that proposes high-confidence defaults.
-
-* Moving forward, the system's robustness could be significantly improved by integrating a Voice Activity Detection layer to pre-filter noise or by fine-tuning the ASR model on accented financial speech.
-
+Future work could include a more diverse speaker dataset, independent human review of expected categories, voice-activity detection for noisy inputs, and comparison across speech-recognition models.
 
 ---
 
