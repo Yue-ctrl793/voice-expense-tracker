@@ -88,9 +88,9 @@ I tested DeepSeek V3 on 1,000 synthetic expense statements containing multiple i
 | Metric | Result | Analysis |
 | :--- | :--- | :--- |
 | **Average Latency** | **2.95s** | High efficiency for a large language model. |
-| **Average Category Accuracy** | **88.94%** | **Excellent.** Indicates the model has strong semantic understanding and correctly maps items to their logical categories almost 90% of the time. |
-| **Average Slot Accuracy** | **80.58%** | **Good.** The model captures the majority of field-level details correctly. |
-| **Average Final JSON Accuracy** | **60.40%** | **Moderate.** The gap between Category Accuracy and Final Accuracy highlights the strictness of the exact-match metric. |
+| **Average Category Accuracy** | **88.94%** | Indicates the model has strong semantic understanding and correctly maps items to their logical categories almost 90% of the time. |
+| **Average Slot Accuracy** | **80.58%** | The model captures the majority of field-level details correctly. |
+| **Average Final JSON Accuracy** | **60.40%** |The gap between Category Accuracy and Final Accuracy highlights the strictness of the exact-match metric. |
 
 **Error Analysis**
 
@@ -123,9 +123,9 @@ I evaluated the complete Whisper Small–DeepSeek pipeline using 50 recorded aud
 | Metric | Result | Analysis |
 | :--- | :--- | :--- |
 | **Average System Latency** | **3.83s** | Performance is acceptable for real-time user interaction. |
-| **Average Slot Accuracy** | **80.44%** | **High.** Indicates the system correctly identifies individual fields (Item/Amount) in the majority of cases, even if the full JSON structure is not a perfect match. |
-| **Average Category Accuracy**| **76.33%** | **High.** Shows that the LLM's reasoning and classification logic remains robust even when minor transcription errors occur. |
-| **Average Final JSON Accuracy** | **58.00%** | **Moderate.** The score is relatively lower, see failure analysis. |
+| **Average Slot Accuracy** | **80.44%** | Indicates the system correctly identifies individual fields (Item/Amount) in the majority of cases, even if the full JSON structure is not a perfect match. |
+| **Average Category Accuracy**| **76.33%** | Shows that the LLM's reasoning and classification logic remains robust even when minor transcription errors occur. |
+| **Average Final JSON Accuracy** | **58.00%** | The score is relatively lower, see failure analysis. |
 
 
 #### Performance by Category (Summary)
