@@ -87,7 +87,6 @@ I tested DeepSeek V3 on 1,000 synthetic expense statements containing multiple i
 
 | Metric | Result | Analysis |
 | :--- | :--- | :--- |
-| **Sample Size** | 1000 | Statistically significant volume. |
 | **Average Latency** | **2.95s** | High efficiency for a large language model. |
 | **Average Category Accuracy** | **88.94%** | **Excellent.** Indicates the model has strong semantic understanding and correctly maps items to their logical categories almost 90% of the time. |
 | **Average Slot Accuracy** | **80.58%** | **Good.** The model captures the majority of field-level details correctly. |
