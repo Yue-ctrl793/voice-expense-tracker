@@ -34,7 +34,7 @@ To run locally:
 
     Create a .streamlit/secrets.toml file and add your DeepSeek API Key:
     ```bash
-    DEEPSEEK_API_KEY = "sk-72dffba7962240dab3ef69f92229d83e"
+    DEEPSEEK_API_KEY = "your_api_key_here"
     ```
 
 3.  **Run the Application:**
