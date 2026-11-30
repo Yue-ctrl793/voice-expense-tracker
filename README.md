@@ -70,7 +70,7 @@ The evaluation was conducted in two distinct phases:
 * **Phase I: Logic at Scale (DeepSeek Only)**
     * **Dataset:** 1000 synthetic text samples generated via DeepSeek.
     * **Complexity:** Included complex sentence structures, self-corrections (e.g., "I spent 40, wait, actually 50..."), and multi-item lists.
-    * **Goal:** To statistically validate DeepSeek's ability to extract JSON and follow prompt instructions without the variable of speech recognition errors.
+    * **Goal:** To evaluate structured extraction independently of speech-recognition errors.
 
 * **Phase II: Pipeline Robustness**
     * **Dataset:** 50 manual audio recordings created for this project.
@@ -110,11 +110,11 @@ To understand the nature of the 396 failure cases (where Final Accuracy < 100%),
 2.  **Wrong Categorization (28.3%):**
     Category errors often stemmed from ambiguous items (e.g., classifying *Gift* as *Other* instead of *Retail*). Given the high overall Category Accuracy (88.94%), the model shows strong adherence to financial taxonomy, with errors largely falling into defensible ambiguity.
 
-3.  **Low Hallucination Rate (< 2%):**
-    Only 19 cases out of the full 1000 dataset (1.9%) resulted in missing or hallucinated items. This proves the system is reliable in capturing the correct number of transactions, which is critical for a bookkeeping application.
+3.  **Missing or Extra Items (1.9%):**
+    Only 19 cases out of the full 1000 dataset (1.9%) resulted in missing or hallucinated items. 
 
 **Conclusion:**
-Phase I confirms that DeepSeek V3 acts as a robust reasoning engine. The discrepancy between the high Category/Slot Accuracy and the lower Final Accuracy is primarily an artifact of strict string matching rather than a failure of logic.
+In this test set, category and slot accuracy were higher than exact-match accuracy. The discrepancy between the high Category/Slot Accuracy and the lower Final Accuracy is primarily an artifact of strict string matching rather than a failure of logic.
 
 ### 3. Phase II Results (Quantitative)
 
